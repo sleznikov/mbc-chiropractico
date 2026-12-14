@@ -8,7 +8,7 @@ Open `index.html` in a browser, or upload the whole folder to any host
 index.html            the whole page
 assets/css/style.css  all styling
 assets/js/main.js     menu, scroll effects, contact form
-assets/img/           logo variants + the doctor's portrait
+assets/img/           logo variants + all the photos used on the page
 ```
 
 ---
@@ -45,22 +45,39 @@ and replace every occurrence.
 > international form `tel:+393485323633` / `wa.me/393485323633`.
 
 ### Photos
-Dashed placeholders show exactly where a photo goes and the size to supply.
-Drop the file into `assets/img/` and swap the placeholder `<div>` for an
-`<img>`:
+All photo slots are filled. Where each one is used:
 
-```html
-<!-- before -->
-<div class="ph reveal" data-label="Sala trattamenti · 1600×1100"></div>
+| Spot on the page | File | Made from |
+|---|---|---|
+| Hero (arched portrait) | `dr-bhardwaj-ritratto.jpg` | `IMG_4248` |
+| Chi sono | `dr-bhardwaj-beagle.jpg` | `IMG_4242` |
+| Lo studio, gallery (in order) | `dr-bhardwaj-giardino.jpg`, `studio-sala-trattamenti.jpg`, `studio-ambiente.jpg`, `dr-bhardwaj-beagle-2.jpg`, `dr-bhardwaj-edera.jpg`, `dr-bhardwaj-albero.jpg` | `IMG_4249`, `4253`, `4252`, `4245`, `4246`, `4243` |
+| Link preview (WhatsApp, Facebook…) | `og-image.jpg` | `IMG_4249` |
+| Not used, ready to swap in | `dr-bhardwaj-camice.jpg`, `studio-ambiente-2.jpg`, `dr-bhardwaj.jpg` (the old portrait) | `IMG_4247`, `4251` |
 
-<!-- after -->
-<img class="reveal" src="assets/img/sala-trattamenti.jpg"
-     alt="Sala trattamenti dello studio" width="1600" height="1100">
-```
+**Most of these are cropped phone screenshots, not the real photo files.**
+`IMG_4242`–`IMG_4249` were screenshots of a file viewer (status bar,
+"File 27 of 81", Share button). They have been cropped down to the
+photo, but a screenshot only keeps about 946 px of width, and a landscape
+shot ends up 946×626. That looks fine at normal size but a little soft on
+large retina screens. The original files are the ones named on the
+screenshots. Ask whoever has the shoot for these at full size:
 
-Needed: one portrait in the studio (`900×1150`), four studio shots
-(two at `1600×1100`, two at `1200×1100`), and ideally a dedicated
-social-sharing image at `1200×630`.
+`IMG_9494.JPG` (hero) · `IMG_9491 copy.jpg` · `IMG_9492.JPG` · `IMG_9498.JPG` ·
+`IMG_9500.JPG` · the `IMG_95…copy.jpeg` with the beagle
+
+To use a better file, save it over the matching `.jpg` above. Keep the
+same name and orientation, then update the `width`/`height` numbers in
+the `<img>` tag. Export at about 1600 px on the long side.
+
+**Changing what part of a photo shows.** Gallery tiles crop each photo to
+fit. Every gallery `<img>` has a `style="object-position:50% 25%"`.
+The second number moves the visible area: `0%` shows the top of the
+photo, `100%` the bottom.
+
+The `IMG_*` files in `assets/img/` are the untouched originals. The page
+does not use them, so you can delete them before publishing (they add
+about 4 MB to the upload).
 
 ### Map
 Replace the map placeholder with the embed code from Google Maps
@@ -123,13 +140,15 @@ Three logo files, used in different places:
 ## 4. Before going live
 
 - [ ] Fill in every `TODO` listed above
-- [ ] Replace photo placeholders with real pictures
+- [x] Replace photo placeholders with real pictures
+- [ ] Swap in the full-resolution originals of the shoot (see *Photos* above)
+- [ ] Delete the unused `IMG_*` originals from `assets/img/`
 - [ ] Write the privacy and cookie pages
 - [ ] Set the real domain in the canonical link, OG tags and JSON-LD
 - [ ] Check the services list in "Trattamenti" is accurate
 - [ ] Claim the Google Business Profile and use the same address and hours
       as the JSON-LD block, so Google sees them as consistent
-- [ ] Compress the photos (TinyPNG or Squoosh) before uploading
+- [x] Compress the photos (all are 85–270 KB)
 
 ---
 

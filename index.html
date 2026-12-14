@@ -20,7 +20,11 @@
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Dr. Mukesh Bhardwaj — Chiropratico a Roma">
 <meta property="og:description" content="Approccio olistico alla salute: postura, chiropratica, nutrizione e stile di vita. Studio a Roma.">
-<meta property="og:image" content="assets/img/dr-bhardwaj.jpg"><!-- TODO: immagine 1200x630 dedicata -->
+<!-- I social vogliono l'indirizzo completo dell'immagine: cambia il dominio insieme agli altri TODO -->
+<meta property="og:image" content="https://ESEMPIO-DOMINIO.it/assets/img/og-image.jpg">
+<meta property="og:image:width" content="946">
+<meta property="og:image:height" content="495">
+<meta property="og:image:alt" content="Il Dr. Mukesh Bhardwaj in camice, sorridente, davanti a una siepe">
 <meta property="og:url" content="https://ESEMPIO-DOMINIO.it/"><!-- TODO -->
 
 <link rel="icon" href="assets/img/logo.png" type="image/png">
@@ -130,7 +134,7 @@
 
       <figure class="hero__figure reveal">
         <div class="arch">
-          <img src="assets/img/dr-bhardwaj.jpg" alt="Ritratto del Dr. Mukesh Bhardwaj, chiropratico a Roma" width="1075" height="1217">
+          <img src="assets/img/dr-bhardwaj-ritratto.jpg" alt="Ritratto del Dr. Mukesh Bhardwaj in camice, chiropratico a Roma" width="946" height="1278" fetchpriority="high">
         </div>
         <figcaption class="hero__caption">
           <svg class="ico-fleur" aria-hidden="true"><use href="#ico-fleur"></use></svg>
@@ -149,8 +153,11 @@
       <div class="split">
 
         <div class="split__media reveal">
-          <!-- SOSTITUIRE con una foto del dottore in studio (verticale, 900x1150 ca.) -->
-          <div class="ph ph--portrait" data-label="Foto in studio &middot; verticale 900&times;1150"></div>
+          <div class="portrait-frame">
+            <img class="portrait" src="assets/img/dr-bhardwaj-beagle.jpg"
+                 alt="Il Dr. Mukesh Bhardwaj all'aperto, accanto a un beagle"
+                 width="946" height="1278" loading="lazy" decoding="async">
+          </div>
           <div class="badge-card">
             <svg class="ico-fleur" aria-hidden="true"><use href="#ico-fleur"></use></svg>
             <p><strong>Palmer West College of Chiropractors</strong><span>Dottore in Chiropratica (D.C.)</span></p>
@@ -328,13 +335,35 @@
         </p>
       </header>
 
-      <!-- SOSTITUIRE i riquadri con le foto reali dello studio.
-           L'ordine conta: 1&deg; e 4&deg; riquadro sono i piu' larghi. -->
+      <!-- Mosaico a righe di altezza fissa: in ogni riga un riquadro largo
+           (gallery__item--wide) e uno stretto, alternati.
+           "object-position" sceglie quale parte della foto resta visibile:
+           il secondo numero sposta l'inquadratura in alto (0%) o in basso (100%). -->
       <div class="gallery">
-        <div class="ph reveal" data-label="Sala trattamenti &middot; 1600&times;1100"></div>
-        <div class="ph reveal" data-label="Ingresso / reception &middot; 1200&times;1100"></div>
-        <div class="ph reveal" data-label="Dettaglio lettino &middot; 1200&times;1100"></div>
-        <div class="ph reveal" data-label="Il dottore al lavoro &middot; 1600&times;1100"></div>
+        <figure class="gallery__item gallery__item--wide reveal">
+          <img src="assets/img/dr-bhardwaj-giardino.jpg" alt="Il Dr. Mukesh Bhardwaj in camice, sorridente, davanti a una siepe"
+               width="946" height="626" loading="lazy" decoding="async" style="object-position:50% 25%">
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="assets/img/studio-sala-trattamenti.jpg" alt="Sala trattamenti con lettino chiropratico, libreria e diplomi alle pareti"
+               width="1206" height="1330" loading="lazy" decoding="async" style="object-position:50% 78%">
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="assets/img/studio-ambiente.jpg" alt="Ambiente luminoso con poltrone, divano e lettino da trattamento"
+               width="1200" height="1600" loading="lazy" decoding="async" style="object-position:50% 36%">
+        </figure>
+        <figure class="gallery__item gallery__item--wide reveal">
+          <img src="assets/img/dr-bhardwaj-beagle-2.jpg" alt="Il Dr. Mukesh Bhardwaj abbraccia un beagle"
+               width="946" height="626" loading="lazy" decoding="async" style="object-position:50% 55%">
+        </figure>
+        <figure class="gallery__item gallery__item--wide reveal">
+          <img src="assets/img/dr-bhardwaj-edera.jpg" alt="Ritratto del Dr. Mukesh Bhardwaj tra l'edera"
+               width="946" height="626" loading="lazy" decoding="async" style="object-position:50% 60%">
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="assets/img/dr-bhardwaj-albero.jpg" alt="Il Dr. Mukesh Bhardwaj in un giardino"
+               width="946" height="626" loading="lazy" decoding="async">
+        </figure>
       </div>
     </div>
   </section>
@@ -594,7 +623,7 @@
   "name": "MBC Chiropractico — Dr. Mukesh Bhardwaj",
   "description": "Studio chiropratico a Roma. Approccio olistico: postura, chiropratica, nutrizione e stile di vita.",
   "url": "https://ESEMPIO-DOMINIO.it/",
-  "image": "https://ESEMPIO-DOMINIO.it/assets/img/dr-bhardwaj.jpg",
+  "image": "https://ESEMPIO-DOMINIO.it/assets/img/dr-bhardwaj-ritratto.jpg",
   "telephone": "+39 348 532 3633",
   "email": "INSERIRE@EMAIL.it",
   "address": {
