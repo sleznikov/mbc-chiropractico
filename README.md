@@ -80,15 +80,21 @@ does not use them, so you can delete them before publishing (they add
 about 4 MB to the upload).
 
 ### Map
-Replace the map placeholder with the embed code from Google Maps
-(*Share → Embed a map → copy iframe*):
+The contact section has a Google Maps embed that searches for the address
+(`?q=Via+Campobasso+11,+00186+Roma&output=embed`, no API key needed). It
+comes with an *Indicazioni stradali* link that opens directions in Google
+Maps. If the address changes, update `q=` in the iframe and `query=` in
+the link right below it.
 
-```html
-<iframe class="ph--map" src="https://www.google.com/maps/embed?pb=..."
-        width="100%" height="320" style="border:0" loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade"
-        title="Dove siamo"></iframe>
-```
+**Check the postcode.** Google puts Via Campobasso in **Pigneto**, whose
+postcode is most likely **00176**. The card's `00186` is the historic
+center. It may be a one-digit typo. Whatever the right one is, fix it
+in the contact section, the footer and the JSON-LD block.
+
+Once the practice has a Google Business Profile, you can switch to the
+official embed (*Share → Embed a map → copy iframe*). It pins the business
+by name rather than by street address. Keep `class="map"` on the new
+iframe so it keeps the same styling.
 
 ### Legal pages
 `Privacy policy` and `Cookie policy` in the footer currently point at `#privacy`

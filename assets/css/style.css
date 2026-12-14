@@ -386,6 +386,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 }
 .ph--portrait{aspect-ratio:1/1.26;border-radius:50% 50% var(--r) var(--r) / 30% 30% var(--r) var(--r)}
 .ph--map{aspect-ratio:16/10;margin-top:30px}
+.map{
+  display:block;width:100%;height:auto;aspect-ratio:16/10;margin-top:30px;
+  border:1px solid var(--line-soft);border-radius:var(--r);background:var(--cream-2);
+}
 
 /* ---------- 15. Testimonianze ---------- */
 .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:clamp(18px,2.2vw,28px)}
